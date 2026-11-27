@@ -1,0 +1,14 @@
+# 🧀 The kitchen: $GRILLED community
+
+Where players report bugs, share ideas and ask questions about [$GRILLED](https://www.grilledcheese.fun), the free grilled-cheese
+arcade game on Base.
+
+- 🐛 **Something broke?** [Report a bug](https://github.com/PlayGrilled/kitchen/issues/new/choose) (the form asks for what we need).
+- 💡 **Idea or question?** [Discussions](https://github.com/PlayGrilled/kitchen/discussions).
+- 👨‍⚖️ **Shift "In review" or withheld?** Use **Ask for a review** in *My kitchen* on the site. GitHub can't change a shift.
+- 🔒 **Security issue?** Report it [privately](https://github.com/PlayGrilled/contracts/security/advisories/new), never here.
+
+Rules: [/rules](https://www.grilledcheese.fun/rules) · Docs: [/docs](https://www.grilledcheese.fun/docs) ·
+Contracts: [PlayGrilled/contracts](https://github.com/PlayGrilled/contracts) · Kitchen rules: be kind, no shilling, no price talk.
+
+**Never post your seed phrase or private key.** Nobody from $GRILLED will ever DM you first or ask for one.

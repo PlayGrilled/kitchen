@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Ideas and questions
+    url: https://github.com/PlayGrilled/kitchen/discussions
+    about: Suggestions, questions and chat go in Discussions.
+  - name: 👨‍⚖️ My shift is "In review" or withheld
+    url: https://www.grilledcheese.fun/me
+    about: Use "Ask for a review" in My kitchen on the site (3 a week). GitHub can't change a shift.
+  - name: 🔒 Security issue (private)
+    url: https://github.com/PlayGrilled/contracts/security/advisories/new
+    about: Report vulnerabilities privately. Never in a public issue.

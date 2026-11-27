@@ -1,0 +1,13 @@
+name: 🎮 Gameplay feedback
+description: Something feels off: too hard, unfair, confusing, or not fun.
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What feels off?
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: What would make it better?

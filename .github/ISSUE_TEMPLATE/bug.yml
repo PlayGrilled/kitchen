@@ -1,0 +1,40 @@
+name: 🐛 Game bug
+description: Something broke, froze, or looked wrong in the game or on the site.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping fix the kitchen! **Never paste a seed phrase or private key.** A wallet *address* is fine."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options: ["Playing a shift", "Wallet connect / sign-in", "Leaderboard", "Orders / missions", "My kitchen / claims", "Payday / payouts", "Other page"]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw instead.
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser / wallet app
+      placeholder: "e.g. iPhone 15, Coinbase Wallet browser · or · Windows, Chrome + MetaMask"
+    validations: { required: true }
+  - type: input
+    id: when
+    attributes:
+      label: When (roughly, with time zone)
+      placeholder: "e.g. Nov 30, 7:15 pm PT"
+  - type: input
+    id: wallet
+    attributes:
+      label: Wallet address (optional, public address only)
+      placeholder: "0x… (never your seed phrase or key)"
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshot or screen recording (optional)
+      description: Drag files here.

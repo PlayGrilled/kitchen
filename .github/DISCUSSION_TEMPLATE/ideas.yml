@@ -1,0 +1,13 @@
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should the kitchen add or change?
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would be fun or fair
