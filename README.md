@@ -11,4 +11,7 @@ arcade game on Base.
 Rules: [/rules](https://www.grilledcheese.fun/rules) · Docs: [/docs](https://www.grilledcheese.fun/docs) ·
 Contracts: [PlayGrilled/contracts](https://github.com/PlayGrilled/contracts) · Kitchen rules: be kind, no shilling, no price talk.
 
+💬 **Chat with other chefs:** [Break Room on Telegram](https://t.me/PlayGrilledBreakRoom) · news on the [Telegram channel](https://t.me/PlayGrilled),
+[X](https://x.com/PlayGrilled) and [Farcaster](https://farcaster.xyz/playgrilled). The only Break Room admin is @GrilledKitchen.
+
 **Never post your seed phrase or private key.** Nobody from $GRILLED will ever DM you first or ask for one.
