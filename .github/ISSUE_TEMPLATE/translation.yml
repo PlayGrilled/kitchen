@@ -1,0 +1,38 @@
+name: Translation fix
+description: A word or line in Español, Português, Tiếng Việt or Bahasa Indonesia that's wrong or sounds off
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! How we review translations: [TRANSLATIONS.md](https://github.com/PlayGrilled/kitchen/blob/main/TRANSLATIONS.md).
+        Please don't translate game names (Cheese Pull, Bacon Sizzle, Founding Chef, Dish Pit…) or anything in `{curly braces}`.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: ["Español", "Português (Brasil)", "Tiếng Việt", "Bahasa Indonesia"]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did you see it?
+      placeholder: "Game, Scores, Orders, My kitchen, FAQ…"
+  - type: textarea
+    id: now
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Better wording
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why (optional)
