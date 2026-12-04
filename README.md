@@ -6,6 +6,7 @@ arcade game on Base.
 - 🐛 **Something broke?** [Report a bug](https://github.com/PlayGrilled/kitchen/issues/new/choose) (the form asks for what we need).
 - 💡 **Idea or question?** [Discussions](https://github.com/PlayGrilled/kitchen/discussions).
 - 👨‍⚖️ **Shift "In review" or withheld?** Use **Ask for a review** in *My kitchen* on the site. GitHub can't change a shift.
+- 🌍 **Translation wrong?** [Suggest a fix](https://github.com/PlayGrilled/kitchen/issues/new?template=translation.yml). How we translated and checked each language: [TRANSLATIONS.md](TRANSLATIONS.md).
 - 🔒 **Security issue?** Report it [privately](https://github.com/PlayGrilled/contracts/security/advisories/new), never here.
 
 Rules: [/rules](https://www.grilledcheese.fun/rules) · Docs: [/docs](https://www.grilledcheese.fun/docs) ·
