@@ -1,6 +1,6 @@
 # $GRILLED translations: audit
 
-**Status:** live, native-speaker review in progress · **Last updated:** Dec 4, 2026
+**Status:** live, back-translation test done (Spanish, Portuguese), native-speaker review in progress · **Last updated:** Dec 4, 2026
 
 $GRILLED is getting four new languages: **Español, Português (Brasil), Tiếng Việt and Bahasa Indonesia**. Every translation so far was written and reviewed by AI. We'd rather say so than pretend otherwise, so this page shows what each model did, what we found, what we fixed and what still needs a native speaker.
 
@@ -14,10 +14,10 @@ English stays the default. Nobody sees a translation unless they pick it under *
 
 | | Strings | Covers |
 | --- | --- | --- |
-| Each language | 610 | The game, scores, orders, My kitchen, claims, menus, safety warnings, error messages, the FAQ and the language landing pages |
+| Each language | 612 | The game, scores, orders, My kitchen, claims, menus, safety warnings, error messages, the FAQ and the language landing pages |
 
 **Also built for each language:**
-- **A landing page:** [grilledcheese.fun/es](https://www.grilledcheese.fun/es), [/pt](https://www.grilledcheese.fun/pt), [/vi](https://www.grilledcheese.fun/vi) and [/id](https://www.grilledcheese.fun/id) arrive already translated, with their own share card, so search engines and link previews see each language and not only English.
+- **A landing page:** [grilledcheese.fun/es](https://www.grilledcheese.fun/es), [/pt](https://www.grilledcheese.fun/pt), [/vi](https://www.grilledcheese.fun/vi) and [/id](https://www.grilledcheese.fun/id) arrive already translated, with their own share card and a video of a full shift above the Play button, so search engines and link previews see each language and not only English.
 - **An honest label in the game:** "Translated with AI · native review pending". It turns into a ✓ once a native speaker has checked that language.
 
 **Kept in English on purpose:**
@@ -60,6 +60,26 @@ The serious ones first:
 | Spanish for "claim" | *Reclamar* is standard in Spanish crypto writing ([CriptoNoticias](https://www.criptonoticias.com/tecnologia/metamask-dominios-reclamar-tokens/)) | Keep |
 | Portuguese for "holding" | Ledger's pt-BR site uses *segurar* ([Ledger](https://www.ledger.com/pt-br/academy/basta-segurar-e-crescer)) | Keep |
 
+## Back-translation test
+
+A native speaker asked whether we had translated each language back into English, so we did. Each model got only the translated text, in a fresh chat, with no English to look at, and turned it back into English. Lines that came back meaning something different got a second look. The models were told to mark anything odd with `[?]`.
+
+| Language | Models | Lines | Low match | Marked `[?]` | Meaning flipped |
+| --- | --- | --- | --- | --- | --- |
+| Spanish | Claude, Grok | 610 | 41 | 3 (all Claude) | 0 |
+| Portuguese | Claude, Grok | 612 | 52 | 3 (all Claude) | 0 |
+
+**What it caught:**
+- **"Couldn't reach the leaderboard, so this shift wasn't saved"** came back as *"we didn't make it to the board"*, which sounds like not ranking. It means the server couldn't be reached. Fixed in Spanish, Portuguese and Vietnamese (Indonesian already said "couldn't connect").
+- **"Off till reset"** (out of ranked shifts until the daily reset) came back as *"paused until the reset"*. Fixed in all four.
+- **A mistake in our English:** the FAQ answer on holding said "Earning never requires holding" twice. Removed in all five languages.
+- Most low matches were fine synonyms: Scores → *Points*, Leaderboard → *Scoreboard*, Dismiss → *Close*.
+
+**What we learned:**
+- **Two models agreeing doesn't make a line right.** Claude and Grok matched almost word for word, including on the lines that were wrong. The best catch came from one model saying "this is odd".
+- **A weak English line goes wrong the same way in every language.** Both real problems came from the English, so we fixed them in every language at once.
+- We stopped after two languages: Vietnamese and Indonesian already had the same two fixes, and each run costs real credits.
+
 ## What we didn't change, and why
 
 AI reviewers are confident even when they're wrong. These notes were checked and turned down:
@@ -76,13 +96,15 @@ AI reviewers are confident even when they're wrong. These notes were checked and
 ## What's left
 
 - [ ] **Native-speaker review** of each language, starting with the scam warnings (every line beginning `safety.`)
-- [ ] Spanish: a native speaker is reviewing it now
+- [ ] Spanish: a native speaker is reviewing it now, with both back-translations next to every line
 - [ ] Portuguese, Vietnamese, Indonesian: **looking for native speakers**
 - [ ] Phone check of every language on small screens (most of this is done)
 - [ ] Open word questions:
   - Vietnamese *Ca ngon nhất* ("tastiest shift" for best shift): a fun pun, or odd?
   - Vietnamese *Bếp* is used for both kitchen and griddle
   - Spanish *holdear*: too slangy?
+  - Spanish *✓ dentro* and Portuguese *✓ dentro* for "signed in" (comes back as "✓ in")
+  - Portuguese *Sacar* for Claim (comes back as "Withdraw") and *Posição* for Holding
   - Portuguese *suprimento* for token supply
   - Whether to translate the page name *About*
   - Ten Indonesian lines are long for a phone button
